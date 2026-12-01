@@ -1,0 +1,36 @@
+{
+  "reviewed_on": "2026-12-01",
+  "github_username": "woojinlim530",
+  "projects": [
+    {
+      "title": "SafePath",
+      "repository": "https://github.com/woojinlim530/SafePath-Transit-Crime-Minimized-first-and-last-mile-navigator-",
+      "basis": "Public repository README and/or implementation"
+    },
+    {
+      "title": "GPT-2, from the inside",
+      "repository": "https://github.com/woojinlim530/GPT2",
+      "basis": "Public repository README and/or implementation"
+    },
+    {
+      "title": "DeliDash",
+      "repository": "https://github.com/woojinlim530/354DeliveryApp",
+      "basis": "Public repository README and/or implementation"
+    },
+    {
+      "title": "BFS, down to the hardware",
+      "repository": "https://github.com/woojinlim530/DFS-BFS_SIMDvsNON",
+      "basis": "Public repository README and/or implementation"
+    },
+    {
+      "title": "WebSockets from scratch",
+      "repository": "https://github.com/woojinlim530/Websocket_Design",
+      "basis": "Public repository README and/or implementation"
+    },
+    {
+      "title": "Discord music bot",
+      "repository": "https://github.com/woojinlim530/discord-music-bot-py",
+      "basis": "Public repository README and/or implementation"
+    }
+  ]
+}
